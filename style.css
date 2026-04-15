@@ -1,0 +1,181 @@
+/* Thiết lập nền tảng */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+h1,h2,h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Menu Điều Hướng */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(26, 26, 26, 0.85); /* Dark mode Glassmorphism */
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #d4af37; /* Màu nhũ vàng sang trọng */
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 400;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+/* Khu vực Màn hỉnh chính (Hero Banner) */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1542314831-c6a4d14d8376?q=80&w=2670&auto=format&fit=crop') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 900px;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #eee;
+}
+
+.btn-cta {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+    background-color: transparent;
+    color: #d4af37;
+    border: 2px solid #d4af37;
+    cursor: pointer;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-cta:hover {
+    background-color: #d4af37;
+    color: #1a1a1a;
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+    transform: translateY(-3px);
+}
+
+/* Phân vùng tính năng khách sạn */
+.features {
+    padding: 6rem 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    background: #fff;
+}
+
+.feature-card {
+    text-align: center;
+    padding: 2.5rem;
+    border-radius: 12px;
+    transition: transform 0.4s, box-shadow 0.4s;
+    border: 1px solid #eee;
+    background: #fdfbf7;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    border-color: #d4af37;
+}
+
+.feature-card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 1.5rem;
+}
+
+.feature-card h3 {
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+}
+
+/* Hiệu ứng load trang */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Nâng cấp giao diện của Chatbot Dialogflow */
+df-messenger {
+    /* Tuỳ chỉnh tông màu vàng sang trọng cho Chatbot */
+    --df-messenger-button-titlebar-color: #1a1a1a;
+    --df-messenger-button-titlebar-font-color: #d4af37;
+    --df-messenger-bot-message: #fdfbf7;
+    --df-messenger-chat-background-color: #ffffff;
+    --df-messenger-font-color: #333333;
+    --df-messenger-send-icon: #d4af37;
+    --df-messenger-user-message: #d4af37;
+
+    /* Điều chỉnh kích thước (Cách tốt nhất để thu nhỏ toàn bộ Chatbot trên mọi màn hình) */
+    transform: scale(0.82);
+    transform-origin: bottom right;
+    margin-bottom: 5px;
+    margin-right: 5px;
+
+    z-index: 9999;
+}

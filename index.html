@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay - Đẳng Cấp 5 Sao</title>
+    <!-- Thêm phông chữ cao cấp -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Liên kết file CSS tĩnh -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu Điều Hướng -->
+    <nav>
+        <a href="#" class="logo">LUXESTAY</a>
+        <div class="nav-links">
+            <a href="#">Trang chủ</a>
+            <a href="#">Phòng Cao Cấp</a>
+            <a href="#">Ẩm Thực</a>
+            <a href="#">Tiện Ích</a>
+        </div>
+    </nav>
+
+    <!-- Khu vực giới thiệu -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Kỳ Nghỉ Dưỡng Thượng Lưu</h1>
+            <p>Khám phá không gian tinh tế và đẳng cấp. Trợ lý AI đặc biệt của chúng tôi luôn trực tuyến 24/7 để cá nhân hoá trải nghiệm và giúp bạn thiết lập một kỳ nghỉ hoàn hảo chỉ qua vài thao tác.</p>
+            <a href="javascript:void(0)" class="btn-cta" onclick="openChatbot()">Gặp gỡ Lễ Tân AI</a>
+        </div>
+    </section>
+
+    <!-- Tiện ích khách sạn -->
+    <section class="features">
+        <div class="feature-card">
+            <img src="https://m.flamingoresorts.vn/template/img/icon-facilities/ico-bed.svg" alt="Phòng Nghỉ">
+            <h3>Nội Thất Đỉnh Cao</h3>
+            <p>Tầm nhìn bao quát quang cảnh thiên nhiên với thiết kế chuẩn Châu Âu mang lại cảm giác thoải mái tuyệt đối cho mỗi khách hàng.</p>
+        </div>
+        <div class="feature-card">
+            <img src="https://m.flamingoresorts.vn/template/img/icon-facilities/ico-restaurant.svg" alt="Nhà Hàng">
+            <h3>Ẩm Thực 5 Sao</h3>
+            <p>Đánh thức vị giác cùng thực đơn phong phú đến từ bàn tay của các nghệ nhân ẩm thực hàng đầu thế giới.</p>
+        </div>
+        <div class="feature-card">
+            <img src="https://m.flamingoresorts.vn/template/img/icon-facilities/ico-spa.svg" alt="Spa">
+            <h3>Oasis Dưỡng Sinh</h3>
+            <p>Tái tạo năng lượng và cân bằng tâm trí với tổ hợp phương pháp trị liệu thảo dược cao cấp có tuổi đời hơn 100 năm.</p>
+        </div>
+    </section>
+
+    <!-- Dialogflow Messenger (Chatbot) -->
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger 
+        intent="WELCOME" 
+        chat-title="Trợ lý Lễ Tân - Luxe" 
+        agent-id="1db56aa8-7778-4d27-afd4-1866f7f1cd19"
+        language-code="vi">
+    </df-messenger>
+
+    <!-- Liên kết file JS tĩnh -->
+    <script src="app.js"></script>
+</body>
+</html>
